@@ -12,3 +12,6 @@ venv/
 # OS / editor
 .DS_Store
 *.swp
+
+# credenciales locales (nunca versionar; usa pypirc.template)
+.pypirc
