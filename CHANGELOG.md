@@ -4,6 +4,17 @@ All notable versions of `energorna`. Format based on
 [Keep a Changelog](https://keepachangelog.com/); versioning
 [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- `n_interruption_blocks(seq, unit)`: strong counting baseline (number of contiguous
+  interruption blocks). Added after the confound audit: on DM1 (n=7) it ties with
+  `periodicity_loss` (r=+0.834 vs +0.839), so it is the baseline any claim must beat.
+
+### Changed
+- Package docstring rescoped: the observable is not claimed to predict onset better
+  than counting; SCA1 is an informative negative (pathogenic alleles are uninterrupted).
+
 ## [0.1.0] — 2026-07-21
 
 ### Added

@@ -101,6 +101,18 @@ def n_interruptions(seq, unit='CTG'):
     return sum(1 for t in _units(seq, len(unit)) if t != unit)
 
 
+def n_interruption_blocks(seq, unit='CTG'):
+    """Nº de BLOQUES contiguos de interrupción (baseline de conteo FUERTE).
+
+    Añadido 05/09/2026 tras la auditoría de confundidos: en DM1 (n=7) este
+    conteo, sin física, empata con periodicity_loss (r=+0,834 vs +0,839).
+    Es la base contra la que hay que comparar, no n_interruptions.
+    """
+    unit = unit.upper().replace('U', 'T')
+    is_int = [t != unit for t in _units(seq, len(unit))]
+    return sum(1 for i, v in enumerate(is_int) if v and (i == 0 or not is_int[i - 1]))
+
+
 def fragmentation_index(seq, unit='CTG', alpha=1.6):
     """1 - FI, where FI = Σ(perfect_run)^α / n^α (fragmentation baseline)."""
     unit = unit.upper().replace('U', 'T')
