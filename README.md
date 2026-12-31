@@ -147,8 +147,8 @@ Uso solo para investigación (RUO).
 ### Citation / Cita
 
 Vilar Sánchez JA. *energoRNA: local periodicity loss of the mRNA stacking profile predicts
-age at onset in repeat-expansion disorders.* QMetrika Labs, 2026. Method covered by patent
-P202630522 (OEPM). Code under MIT.
+age at onset in repeat-expansion disorders.* QMetrika Labs, 2026. Code under MIT; the
+method is free to use (application P202630522, OEPM 2026, not pursued).
 
 - Repo: https://github.com/josevilar-qbioai/energorna
 - ORCID: https://orcid.org/0009-0008-1057-4223
